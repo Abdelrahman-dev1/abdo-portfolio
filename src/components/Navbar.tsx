@@ -1,5 +1,5 @@
 'use client';
-
+import Link from 'next/link';
 import { useState } from 'react';
 import { Menu, X, BookOpen, Sparkles } from 'lucide-react';
 
@@ -18,47 +18,47 @@ export default function Navbar() {
             <span className='p-2.5 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-900 text-white shadow-lg shadow-blue-900/50 group-hover:scale-125 group-hover:rotate-6 transition-all duration-300'>
               <BookOpen className='w-5 h-5' />
             </span>
-            <span className='group-hover:text-blue-400 transition-colors'>
-              ABDO <span className='text-emerald-400 font-normal'>ASHRAF</span>
+            <span className='text-lg sm:text-xl lg:text-2xl bg-gradient-to-r from-rose-500 via-purple-500 via-blue-400 to-emerald-400 bg-clip-text text-transparent group-hover:brightness-110 transition-all duration-300'>
+              Abdo <span className='font-normal'>Ashraf</span>
             </span>
           </a>
 
           {/* Desktop Links */}
-          <div className='hidden md:flex items-center gap-8 text-sm font-medium text-gray-300'>
-            <a
+          <div className='hidden md:flex items-center gap-8 text-sm font-medium'>
+            <Link
               href='#hero'
-              className='hover:text-emerald-400 hover:scale-110 transition-all duration-200'
+              className='bg-gradient-to-r from-rose-400 via-purple-400 to-blue-400 bg-clip-text text-transparent hover:brightness-125 hover:scale-110 transition-all duration-200'
             >
               Home
-            </a>
-            <a
+            </Link>
+            <Link
               href='#gallery'
-              className='hover:text-blue-400 hover:scale-110 transition-all duration-200'
+              className='bg-gradient-to-r from-purple-400 via-blue-400 to-emerald-400 bg-clip-text text-transparent hover:brightness-125 hover:scale-110 transition-all duration-200'
             >
               Gallery
-            </a>
-            <a
+            </Link>
+            <Link
               href='#whyme'
-              className='hover:text-rose-400 hover:scale-110 transition-all duration-200'
+              className='bg-gradient-to-r from-blue-400 via-emerald-400 to-purple-400 bg-clip-text text-transparent hover:brightness-125 hover:scale-110 transition-all duration-200'
             >
               Philosophy
-            </a>
-            <a
+            </Link>
+            <Link
               href='#contact'
-              className='hover:text-amber-400 hover:scale-110 transition-all duration-200'
+              className='bg-gradient-to-r from-emerald-400 via-purple-400 to-rose-400 bg-clip-text text-transparent hover:brightness-125 hover:scale-110 transition-all duration-200'
             >
               Contact
-            </a>
+            </Link>
           </div>
 
           {/* CTA Button with active scaling */}
           <div className='hidden md:block'>
-            <a
+            <Link
               href='#contact'
-              className='px-6 py-2.5 text-sm font-bold text-white bg-gradient-to-r from-blue-600 via-indigo-600 to-rose-600 rounded-xl shadow-lg shadow-indigo-900/50 hover:scale-110 hover:shadow-rose-900/80 active:scale-95 transition-all duration-300 inline-block'
+              className='px-6 py-2.5 text-sm font-bold text-white bg-gradient-to-r from-rose-600 via-purple-600 via-blue-600 to-emerald-500 rounded-xl shadow-lg shadow-purple-950/60 hover:scale-110 hover:brightness-110 hover:shadow-rose-900/70 active:scale-95 transition-all duration-300 inline-block'
             >
               Book a Trial
-            </a>
+            </Link>
           </div>
 
           {/* Mobile Menu Button */}
